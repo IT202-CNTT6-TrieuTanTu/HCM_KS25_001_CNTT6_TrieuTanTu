@@ -76,9 +76,11 @@ VALUES
 ('OR005', 'P05', 1, 12000000);
 
 
+SET SQL_SAFE_UPDATES = 0;
+
 UPDATE product
 SET price = price * 1.1
-WHERE brand = 'Apple';
+WHERE Nha_San_Xuat = 'Apple';
 
 DELETE FROM customer
 WHERE phone IS NULL;
